@@ -74,7 +74,7 @@ Originally created as a **1st-semester B.Tech CSE** project at Bennett Universit
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/absent-busters.git
+git clone https://github.com/ravishcodes/absent-busters.git
 cd absent-busters
 ```
 
