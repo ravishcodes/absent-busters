@@ -1,0 +1,26 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite database (auto-seeded from data/sample_attendance.csv on first run)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Original Sem 1 files kept locally (contains real classmate names / large binary)
+legacy/
+docs/archive/*.pptx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

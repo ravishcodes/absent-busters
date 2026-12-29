@@ -1,0 +1,513 @@
+date,subject,student,status
+2026-10-05,Python,Aarav Mehta,Present
+2026-10-05,Python,Ananya Iyer,Present
+2026-10-05,Python,Diya Kulkarni,Present
+2026-10-05,Python,Ishaan Verma,Present
+2026-10-05,Python,Kabir Sharma,Present
+2026-10-05,Python,Kavya Nair,Present
+2026-10-05,Python,Meera Joshi,Present
+2026-10-05,Python,Nikhil Rao,Present
+2026-10-05,Python,Priya Menon,Present
+2026-10-05,Python,Rohan Deshmukh,Present
+2026-10-05,Python,Sanya Kapoor,Present
+2026-10-05,Python,Siddharth Jain,Present
+2026-10-05,Python,Tanvi Gupta,Present
+2026-10-05,Python,Varun Reddy,Present
+2026-10-05,Python,Zoya Khan,Present
+2026-10-05,Python,Arjun Patel,Present
+2026-10-05,DBMS,Aarav Mehta,Present
+2026-10-05,DBMS,Ananya Iyer,Absent
+2026-10-05,DBMS,Diya Kulkarni,Present
+2026-10-05,DBMS,Ishaan Verma,Late
+2026-10-05,DBMS,Kabir Sharma,Absent
+2026-10-05,DBMS,Kavya Nair,Present
+2026-10-05,DBMS,Meera Joshi,Present
+2026-10-05,DBMS,Nikhil Rao,Present
+2026-10-05,DBMS,Priya Menon,Absent
+2026-10-05,DBMS,Rohan Deshmukh,Absent
+2026-10-05,DBMS,Sanya Kapoor,Present
+2026-10-05,DBMS,Siddharth Jain,Late
+2026-10-05,DBMS,Tanvi Gupta,Present
+2026-10-05,DBMS,Varun Reddy,Present
+2026-10-05,DBMS,Zoya Khan,Absent
+2026-10-05,DBMS,Arjun Patel,Present
+2026-10-05,DSA,Aarav Mehta,Present
+2026-10-05,DSA,Ananya Iyer,Present
+2026-10-05,DSA,Diya Kulkarni,Present
+2026-10-05,DSA,Ishaan Verma,Present
+2026-10-05,DSA,Kabir Sharma,Present
+2026-10-05,DSA,Kavya Nair,Present
+2026-10-05,DSA,Meera Joshi,Present
+2026-10-05,DSA,Nikhil Rao,Present
+2026-10-05,DSA,Priya Menon,Absent
+2026-10-05,DSA,Rohan Deshmukh,Present
+2026-10-05,DSA,Sanya Kapoor,Late
+2026-10-05,DSA,Siddharth Jain,Present
+2026-10-05,DSA,Tanvi Gupta,Late
+2026-10-05,DSA,Varun Reddy,Present
+2026-10-05,DSA,Zoya Khan,Present
+2026-10-05,DSA,Arjun Patel,Present
+2026-10-05,Computer Networks,Aarav Mehta,Present
+2026-10-05,Computer Networks,Ananya Iyer,Present
+2026-10-05,Computer Networks,Diya Kulkarni,Absent
+2026-10-05,Computer Networks,Ishaan Verma,Absent
+2026-10-05,Computer Networks,Kabir Sharma,Present
+2026-10-05,Computer Networks,Kavya Nair,Present
+2026-10-05,Computer Networks,Meera Joshi,Absent
+2026-10-05,Computer Networks,Nikhil Rao,Present
+2026-10-05,Computer Networks,Priya Menon,Present
+2026-10-05,Computer Networks,Rohan Deshmukh,Present
+2026-10-05,Computer Networks,Sanya Kapoor,Absent
+2026-10-05,Computer Networks,Siddharth Jain,Absent
+2026-10-05,Computer Networks,Tanvi Gupta,Present
+2026-10-05,Computer Networks,Varun Reddy,Present
+2026-10-05,Computer Networks,Zoya Khan,Late
+2026-10-05,Computer Networks,Arjun Patel,Present
+2026-10-08,Python,Aarav Mehta,Present
+2026-10-08,Python,Ananya Iyer,Present
+2026-10-08,Python,Diya Kulkarni,Present
+2026-10-08,Python,Ishaan Verma,Present
+2026-10-08,Python,Kabir Sharma,Present
+2026-10-08,Python,Kavya Nair,Present
+2026-10-08,Python,Meera Joshi,Present
+2026-10-08,Python,Nikhil Rao,Late
+2026-10-08,Python,Priya Menon,Present
+2026-10-08,Python,Rohan Deshmukh,Present
+2026-10-08,Python,Sanya Kapoor,Absent
+2026-10-08,Python,Siddharth Jain,Absent
+2026-10-08,Python,Tanvi Gupta,Present
+2026-10-08,Python,Varun Reddy,Present
+2026-10-08,Python,Zoya Khan,Absent
+2026-10-08,Python,Arjun Patel,Present
+2026-10-08,DBMS,Aarav Mehta,Present
+2026-10-08,DBMS,Ananya Iyer,Present
+2026-10-08,DBMS,Diya Kulkarni,Present
+2026-10-08,DBMS,Ishaan Verma,Present
+2026-10-08,DBMS,Kabir Sharma,Present
+2026-10-08,DBMS,Kavya Nair,Present
+2026-10-08,DBMS,Meera Joshi,Present
+2026-10-08,DBMS,Nikhil Rao,Present
+2026-10-08,DBMS,Priya Menon,Present
+2026-10-08,DBMS,Rohan Deshmukh,Absent
+2026-10-08,DBMS,Sanya Kapoor,Absent
+2026-10-08,DBMS,Siddharth Jain,Absent
+2026-10-08,DBMS,Tanvi Gupta,Present
+2026-10-08,DBMS,Varun Reddy,Absent
+2026-10-08,DBMS,Zoya Khan,Absent
+2026-10-08,DBMS,Arjun Patel,Present
+2026-10-08,DSA,Aarav Mehta,Present
+2026-10-08,DSA,Ananya Iyer,Present
+2026-10-08,DSA,Diya Kulkarni,Present
+2026-10-08,DSA,Ishaan Verma,Present
+2026-10-08,DSA,Kabir Sharma,Present
+2026-10-08,DSA,Kavya Nair,Present
+2026-10-08,DSA,Meera Joshi,Present
+2026-10-08,DSA,Nikhil Rao,Present
+2026-10-08,DSA,Priya Menon,Present
+2026-10-08,DSA,Rohan Deshmukh,Present
+2026-10-08,DSA,Sanya Kapoor,Present
+2026-10-08,DSA,Siddharth Jain,Present
+2026-10-08,DSA,Tanvi Gupta,Present
+2026-10-08,DSA,Varun Reddy,Present
+2026-10-08,DSA,Zoya Khan,Absent
+2026-10-08,DSA,Arjun Patel,Present
+2026-10-08,Computer Networks,Aarav Mehta,Present
+2026-10-08,Computer Networks,Ananya Iyer,Present
+2026-10-08,Computer Networks,Diya Kulkarni,Present
+2026-10-08,Computer Networks,Ishaan Verma,Present
+2026-10-08,Computer Networks,Kabir Sharma,Absent
+2026-10-08,Computer Networks,Kavya Nair,Present
+2026-10-08,Computer Networks,Meera Joshi,Present
+2026-10-08,Computer Networks,Nikhil Rao,Present
+2026-10-08,Computer Networks,Priya Menon,Present
+2026-10-08,Computer Networks,Rohan Deshmukh,Present
+2026-10-08,Computer Networks,Sanya Kapoor,Present
+2026-10-08,Computer Networks,Siddharth Jain,Late
+2026-10-08,Computer Networks,Tanvi Gupta,Present
+2026-10-08,Computer Networks,Varun Reddy,Absent
+2026-10-08,Computer Networks,Zoya Khan,Present
+2026-10-08,Computer Networks,Arjun Patel,Present
+2026-10-12,Python,Aarav Mehta,Present
+2026-10-12,Python,Ananya Iyer,Present
+2026-10-12,Python,Diya Kulkarni,Absent
+2026-10-12,Python,Ishaan Verma,Present
+2026-10-12,Python,Kabir Sharma,Present
+2026-10-12,Python,Kavya Nair,Present
+2026-10-12,Python,Meera Joshi,Present
+2026-10-12,Python,Nikhil Rao,Absent
+2026-10-12,Python,Priya Menon,Present
+2026-10-12,Python,Rohan Deshmukh,Present
+2026-10-12,Python,Sanya Kapoor,Present
+2026-10-12,Python,Siddharth Jain,Absent
+2026-10-12,Python,Tanvi Gupta,Absent
+2026-10-12,Python,Varun Reddy,Present
+2026-10-12,Python,Zoya Khan,Absent
+2026-10-12,Python,Arjun Patel,Present
+2026-10-12,DBMS,Aarav Mehta,Present
+2026-10-12,DBMS,Ananya Iyer,Present
+2026-10-12,DBMS,Diya Kulkarni,Present
+2026-10-12,DBMS,Ishaan Verma,Present
+2026-10-12,DBMS,Kabir Sharma,Present
+2026-10-12,DBMS,Kavya Nair,Present
+2026-10-12,DBMS,Meera Joshi,Absent
+2026-10-12,DBMS,Nikhil Rao,Absent
+2026-10-12,DBMS,Priya Menon,Absent
+2026-10-12,DBMS,Rohan Deshmukh,Present
+2026-10-12,DBMS,Sanya Kapoor,Present
+2026-10-12,DBMS,Siddharth Jain,Present
+2026-10-12,DBMS,Tanvi Gupta,Present
+2026-10-12,DBMS,Varun Reddy,Present
+2026-10-12,DBMS,Zoya Khan,Absent
+2026-10-12,DBMS,Arjun Patel,Present
+2026-10-12,DSA,Aarav Mehta,Present
+2026-10-12,DSA,Ananya Iyer,Present
+2026-10-12,DSA,Diya Kulkarni,Present
+2026-10-12,DSA,Ishaan Verma,Present
+2026-10-12,DSA,Kabir Sharma,Absent
+2026-10-12,DSA,Kavya Nair,Present
+2026-10-12,DSA,Meera Joshi,Present
+2026-10-12,DSA,Nikhil Rao,Present
+2026-10-12,DSA,Priya Menon,Present
+2026-10-12,DSA,Rohan Deshmukh,Present
+2026-10-12,DSA,Sanya Kapoor,Absent
+2026-10-12,DSA,Siddharth Jain,Present
+2026-10-12,DSA,Tanvi Gupta,Present
+2026-10-12,DSA,Varun Reddy,Absent
+2026-10-12,DSA,Zoya Khan,Present
+2026-10-12,DSA,Arjun Patel,Present
+2026-10-12,Computer Networks,Aarav Mehta,Present
+2026-10-12,Computer Networks,Ananya Iyer,Absent
+2026-10-12,Computer Networks,Diya Kulkarni,Present
+2026-10-12,Computer Networks,Ishaan Verma,Absent
+2026-10-12,Computer Networks,Kabir Sharma,Absent
+2026-10-12,Computer Networks,Kavya Nair,Present
+2026-10-12,Computer Networks,Meera Joshi,Present
+2026-10-12,Computer Networks,Nikhil Rao,Present
+2026-10-12,Computer Networks,Priya Menon,Absent
+2026-10-12,Computer Networks,Rohan Deshmukh,Absent
+2026-10-12,Computer Networks,Sanya Kapoor,Absent
+2026-10-12,Computer Networks,Siddharth Jain,Absent
+2026-10-12,Computer Networks,Tanvi Gupta,Present
+2026-10-12,Computer Networks,Varun Reddy,Present
+2026-10-12,Computer Networks,Zoya Khan,Present
+2026-10-12,Computer Networks,Arjun Patel,Present
+2026-10-15,Python,Aarav Mehta,Present
+2026-10-15,Python,Ananya Iyer,Present
+2026-10-15,Python,Diya Kulkarni,Present
+2026-10-15,Python,Ishaan Verma,Absent
+2026-10-15,Python,Kabir Sharma,Present
+2026-10-15,Python,Kavya Nair,Present
+2026-10-15,Python,Meera Joshi,Absent
+2026-10-15,Python,Nikhil Rao,Absent
+2026-10-15,Python,Priya Menon,Present
+2026-10-15,Python,Rohan Deshmukh,Present
+2026-10-15,Python,Sanya Kapoor,Present
+2026-10-15,Python,Siddharth Jain,Present
+2026-10-15,Python,Tanvi Gupta,Present
+2026-10-15,Python,Varun Reddy,Present
+2026-10-15,Python,Zoya Khan,Late
+2026-10-15,Python,Arjun Patel,Present
+2026-10-15,DBMS,Aarav Mehta,Present
+2026-10-15,DBMS,Ananya Iyer,Present
+2026-10-15,DBMS,Diya Kulkarni,Present
+2026-10-15,DBMS,Ishaan Verma,Present
+2026-10-15,DBMS,Kabir Sharma,Present
+2026-10-15,DBMS,Kavya Nair,Present
+2026-10-15,DBMS,Meera Joshi,Present
+2026-10-15,DBMS,Nikhil Rao,Absent
+2026-10-15,DBMS,Priya Menon,Present
+2026-10-15,DBMS,Rohan Deshmukh,Absent
+2026-10-15,DBMS,Sanya Kapoor,Absent
+2026-10-15,DBMS,Siddharth Jain,Absent
+2026-10-15,DBMS,Tanvi Gupta,Present
+2026-10-15,DBMS,Varun Reddy,Present
+2026-10-15,DBMS,Zoya Khan,Absent
+2026-10-15,DBMS,Arjun Patel,Present
+2026-10-15,DSA,Aarav Mehta,Present
+2026-10-15,DSA,Ananya Iyer,Present
+2026-10-15,DSA,Diya Kulkarni,Absent
+2026-10-15,DSA,Ishaan Verma,Absent
+2026-10-15,DSA,Kabir Sharma,Present
+2026-10-15,DSA,Kavya Nair,Present
+2026-10-15,DSA,Meera Joshi,Absent
+2026-10-15,DSA,Nikhil Rao,Present
+2026-10-15,DSA,Priya Menon,Present
+2026-10-15,DSA,Rohan Deshmukh,Present
+2026-10-15,DSA,Sanya Kapoor,Present
+2026-10-15,DSA,Siddharth Jain,Present
+2026-10-15,DSA,Tanvi Gupta,Present
+2026-10-15,DSA,Varun Reddy,Present
+2026-10-15,DSA,Zoya Khan,Absent
+2026-10-15,DSA,Arjun Patel,Present
+2026-10-15,Computer Networks,Aarav Mehta,Present
+2026-10-15,Computer Networks,Ananya Iyer,Present
+2026-10-15,Computer Networks,Diya Kulkarni,Present
+2026-10-15,Computer Networks,Ishaan Verma,Absent
+2026-10-15,Computer Networks,Kabir Sharma,Present
+2026-10-15,Computer Networks,Kavya Nair,Absent
+2026-10-15,Computer Networks,Meera Joshi,Present
+2026-10-15,Computer Networks,Nikhil Rao,Absent
+2026-10-15,Computer Networks,Priya Menon,Present
+2026-10-15,Computer Networks,Rohan Deshmukh,Present
+2026-10-15,Computer Networks,Sanya Kapoor,Absent
+2026-10-15,Computer Networks,Siddharth Jain,Present
+2026-10-15,Computer Networks,Tanvi Gupta,Present
+2026-10-15,Computer Networks,Varun Reddy,Present
+2026-10-15,Computer Networks,Zoya Khan,Present
+2026-10-15,Computer Networks,Arjun Patel,Present
+2026-10-19,Python,Aarav Mehta,Present
+2026-10-19,Python,Ananya Iyer,Present
+2026-10-19,Python,Diya Kulkarni,Present
+2026-10-19,Python,Ishaan Verma,Present
+2026-10-19,Python,Kabir Sharma,Present
+2026-10-19,Python,Kavya Nair,Present
+2026-10-19,Python,Meera Joshi,Absent
+2026-10-19,Python,Nikhil Rao,Late
+2026-10-19,Python,Priya Menon,Present
+2026-10-19,Python,Rohan Deshmukh,Present
+2026-10-19,Python,Sanya Kapoor,Absent
+2026-10-19,Python,Siddharth Jain,Present
+2026-10-19,Python,Tanvi Gupta,Present
+2026-10-19,Python,Varun Reddy,Present
+2026-10-19,Python,Zoya Khan,Absent
+2026-10-19,Python,Arjun Patel,Present
+2026-10-19,DBMS,Aarav Mehta,Absent
+2026-10-19,DBMS,Ananya Iyer,Present
+2026-10-19,DBMS,Diya Kulkarni,Present
+2026-10-19,DBMS,Ishaan Verma,Present
+2026-10-19,DBMS,Kabir Sharma,Absent
+2026-10-19,DBMS,Kavya Nair,Present
+2026-10-19,DBMS,Meera Joshi,Absent
+2026-10-19,DBMS,Nikhil Rao,Late
+2026-10-19,DBMS,Priya Menon,Late
+2026-10-19,DBMS,Rohan Deshmukh,Absent
+2026-10-19,DBMS,Sanya Kapoor,Absent
+2026-10-19,DBMS,Siddharth Jain,Absent
+2026-10-19,DBMS,Tanvi Gupta,Present
+2026-10-19,DBMS,Varun Reddy,Present
+2026-10-19,DBMS,Zoya Khan,Present
+2026-10-19,DBMS,Arjun Patel,Present
+2026-10-19,DSA,Aarav Mehta,Present
+2026-10-19,DSA,Ananya Iyer,Present
+2026-10-19,DSA,Diya Kulkarni,Present
+2026-10-19,DSA,Ishaan Verma,Present
+2026-10-19,DSA,Kabir Sharma,Present
+2026-10-19,DSA,Kavya Nair,Present
+2026-10-19,DSA,Meera Joshi,Present
+2026-10-19,DSA,Nikhil Rao,Present
+2026-10-19,DSA,Priya Menon,Present
+2026-10-19,DSA,Rohan Deshmukh,Present
+2026-10-19,DSA,Sanya Kapoor,Present
+2026-10-19,DSA,Siddharth Jain,Present
+2026-10-19,DSA,Tanvi Gupta,Present
+2026-10-19,DSA,Varun Reddy,Present
+2026-10-19,DSA,Zoya Khan,Present
+2026-10-19,DSA,Arjun Patel,Present
+2026-10-19,Computer Networks,Aarav Mehta,Present
+2026-10-19,Computer Networks,Ananya Iyer,Late
+2026-10-19,Computer Networks,Diya Kulkarni,Absent
+2026-10-19,Computer Networks,Ishaan Verma,Present
+2026-10-19,Computer Networks,Kabir Sharma,Absent
+2026-10-19,Computer Networks,Kavya Nair,Present
+2026-10-19,Computer Networks,Meera Joshi,Absent
+2026-10-19,Computer Networks,Nikhil Rao,Present
+2026-10-19,Computer Networks,Priya Menon,Absent
+2026-10-19,Computer Networks,Rohan Deshmukh,Absent
+2026-10-19,Computer Networks,Sanya Kapoor,Late
+2026-10-19,Computer Networks,Siddharth Jain,Present
+2026-10-19,Computer Networks,Tanvi Gupta,Present
+2026-10-19,Computer Networks,Varun Reddy,Present
+2026-10-19,Computer Networks,Zoya Khan,Present
+2026-10-19,Computer Networks,Arjun Patel,Present
+2026-10-22,Python,Aarav Mehta,Present
+2026-10-22,Python,Ananya Iyer,Present
+2026-10-22,Python,Diya Kulkarni,Present
+2026-10-22,Python,Ishaan Verma,Present
+2026-10-22,Python,Kabir Sharma,Present
+2026-10-22,Python,Kavya Nair,Present
+2026-10-22,Python,Meera Joshi,Present
+2026-10-22,Python,Nikhil Rao,Present
+2026-10-22,Python,Priya Menon,Present
+2026-10-22,Python,Rohan Deshmukh,Present
+2026-10-22,Python,Sanya Kapoor,Present
+2026-10-22,Python,Siddharth Jain,Absent
+2026-10-22,Python,Tanvi Gupta,Present
+2026-10-22,Python,Varun Reddy,Present
+2026-10-22,Python,Zoya Khan,Absent
+2026-10-22,Python,Arjun Patel,Present
+2026-10-22,DBMS,Aarav Mehta,Present
+2026-10-22,DBMS,Ananya Iyer,Present
+2026-10-22,DBMS,Diya Kulkarni,Present
+2026-10-22,DBMS,Ishaan Verma,Present
+2026-10-22,DBMS,Kabir Sharma,Present
+2026-10-22,DBMS,Kavya Nair,Present
+2026-10-22,DBMS,Meera Joshi,Present
+2026-10-22,DBMS,Nikhil Rao,Present
+2026-10-22,DBMS,Priya Menon,Present
+2026-10-22,DBMS,Rohan Deshmukh,Present
+2026-10-22,DBMS,Sanya Kapoor,Present
+2026-10-22,DBMS,Siddharth Jain,Present
+2026-10-22,DBMS,Tanvi Gupta,Present
+2026-10-22,DBMS,Varun Reddy,Present
+2026-10-22,DBMS,Zoya Khan,Absent
+2026-10-22,DBMS,Arjun Patel,Absent
+2026-10-22,DSA,Aarav Mehta,Present
+2026-10-22,DSA,Ananya Iyer,Present
+2026-10-22,DSA,Diya Kulkarni,Present
+2026-10-22,DSA,Ishaan Verma,Present
+2026-10-22,DSA,Kabir Sharma,Late
+2026-10-22,DSA,Kavya Nair,Present
+2026-10-22,DSA,Meera Joshi,Present
+2026-10-22,DSA,Nikhil Rao,Present
+2026-10-22,DSA,Priya Menon,Present
+2026-10-22,DSA,Rohan Deshmukh,Absent
+2026-10-22,DSA,Sanya Kapoor,Absent
+2026-10-22,DSA,Siddharth Jain,Present
+2026-10-22,DSA,Tanvi Gupta,Present
+2026-10-22,DSA,Varun Reddy,Present
+2026-10-22,DSA,Zoya Khan,Absent
+2026-10-22,DSA,Arjun Patel,Absent
+2026-10-22,Computer Networks,Aarav Mehta,Absent
+2026-10-22,Computer Networks,Ananya Iyer,Present
+2026-10-22,Computer Networks,Diya Kulkarni,Present
+2026-10-22,Computer Networks,Ishaan Verma,Present
+2026-10-22,Computer Networks,Kabir Sharma,Present
+2026-10-22,Computer Networks,Kavya Nair,Present
+2026-10-22,Computer Networks,Meera Joshi,Present
+2026-10-22,Computer Networks,Nikhil Rao,Absent
+2026-10-22,Computer Networks,Priya Menon,Present
+2026-10-22,Computer Networks,Rohan Deshmukh,Absent
+2026-10-22,Computer Networks,Sanya Kapoor,Late
+2026-10-22,Computer Networks,Siddharth Jain,Absent
+2026-10-22,Computer Networks,Tanvi Gupta,Present
+2026-10-22,Computer Networks,Varun Reddy,Present
+2026-10-22,Computer Networks,Zoya Khan,Late
+2026-10-22,Computer Networks,Arjun Patel,Absent
+2026-10-26,Python,Aarav Mehta,Present
+2026-10-26,Python,Ananya Iyer,Present
+2026-10-26,Python,Diya Kulkarni,Present
+2026-10-26,Python,Ishaan Verma,Present
+2026-10-26,Python,Kabir Sharma,Present
+2026-10-26,Python,Kavya Nair,Absent
+2026-10-26,Python,Meera Joshi,Present
+2026-10-26,Python,Nikhil Rao,Present
+2026-10-26,Python,Priya Menon,Present
+2026-10-26,Python,Rohan Deshmukh,Absent
+2026-10-26,Python,Sanya Kapoor,Late
+2026-10-26,Python,Siddharth Jain,Present
+2026-10-26,Python,Tanvi Gupta,Present
+2026-10-26,Python,Varun Reddy,Present
+2026-10-26,Python,Zoya Khan,Present
+2026-10-26,Python,Arjun Patel,Present
+2026-10-26,DBMS,Aarav Mehta,Present
+2026-10-26,DBMS,Ananya Iyer,Present
+2026-10-26,DBMS,Diya Kulkarni,Present
+2026-10-26,DBMS,Ishaan Verma,Present
+2026-10-26,DBMS,Kabir Sharma,Absent
+2026-10-26,DBMS,Kavya Nair,Present
+2026-10-26,DBMS,Meera Joshi,Present
+2026-10-26,DBMS,Nikhil Rao,Present
+2026-10-26,DBMS,Priya Menon,Present
+2026-10-26,DBMS,Rohan Deshmukh,Present
+2026-10-26,DBMS,Sanya Kapoor,Absent
+2026-10-26,DBMS,Siddharth Jain,Absent
+2026-10-26,DBMS,Tanvi Gupta,Present
+2026-10-26,DBMS,Varun Reddy,Present
+2026-10-26,DBMS,Zoya Khan,Absent
+2026-10-26,DBMS,Arjun Patel,Present
+2026-10-26,DSA,Aarav Mehta,Present
+2026-10-26,DSA,Ananya Iyer,Present
+2026-10-26,DSA,Diya Kulkarni,Absent
+2026-10-26,DSA,Ishaan Verma,Present
+2026-10-26,DSA,Kabir Sharma,Present
+2026-10-26,DSA,Kavya Nair,Present
+2026-10-26,DSA,Meera Joshi,Late
+2026-10-26,DSA,Nikhil Rao,Absent
+2026-10-26,DSA,Priya Menon,Absent
+2026-10-26,DSA,Rohan Deshmukh,Present
+2026-10-26,DSA,Sanya Kapoor,Absent
+2026-10-26,DSA,Siddharth Jain,Present
+2026-10-26,DSA,Tanvi Gupta,Present
+2026-10-26,DSA,Varun Reddy,Present
+2026-10-26,DSA,Zoya Khan,Present
+2026-10-26,DSA,Arjun Patel,Present
+2026-10-26,Computer Networks,Aarav Mehta,Present
+2026-10-26,Computer Networks,Ananya Iyer,Present
+2026-10-26,Computer Networks,Diya Kulkarni,Present
+2026-10-26,Computer Networks,Ishaan Verma,Late
+2026-10-26,Computer Networks,Kabir Sharma,Absent
+2026-10-26,Computer Networks,Kavya Nair,Present
+2026-10-26,Computer Networks,Meera Joshi,Absent
+2026-10-26,Computer Networks,Nikhil Rao,Absent
+2026-10-26,Computer Networks,Priya Menon,Present
+2026-10-26,Computer Networks,Rohan Deshmukh,Present
+2026-10-26,Computer Networks,Sanya Kapoor,Absent
+2026-10-26,Computer Networks,Siddharth Jain,Absent
+2026-10-26,Computer Networks,Tanvi Gupta,Present
+2026-10-26,Computer Networks,Varun Reddy,Present
+2026-10-26,Computer Networks,Zoya Khan,Present
+2026-10-26,Computer Networks,Arjun Patel,Absent
+2026-10-29,Python,Aarav Mehta,Present
+2026-10-29,Python,Ananya Iyer,Present
+2026-10-29,Python,Diya Kulkarni,Present
+2026-10-29,Python,Ishaan Verma,Present
+2026-10-29,Python,Kabir Sharma,Present
+2026-10-29,Python,Kavya Nair,Present
+2026-10-29,Python,Meera Joshi,Absent
+2026-10-29,Python,Nikhil Rao,Present
+2026-10-29,Python,Priya Menon,Present
+2026-10-29,Python,Rohan Deshmukh,Absent
+2026-10-29,Python,Sanya Kapoor,Absent
+2026-10-29,Python,Siddharth Jain,Present
+2026-10-29,Python,Tanvi Gupta,Present
+2026-10-29,Python,Varun Reddy,Present
+2026-10-29,Python,Zoya Khan,Absent
+2026-10-29,Python,Arjun Patel,Present
+2026-10-29,DBMS,Aarav Mehta,Present
+2026-10-29,DBMS,Ananya Iyer,Late
+2026-10-29,DBMS,Diya Kulkarni,Present
+2026-10-29,DBMS,Ishaan Verma,Present
+2026-10-29,DBMS,Kabir Sharma,Present
+2026-10-29,DBMS,Kavya Nair,Present
+2026-10-29,DBMS,Meera Joshi,Absent
+2026-10-29,DBMS,Nikhil Rao,Present
+2026-10-29,DBMS,Priya Menon,Present
+2026-10-29,DBMS,Rohan Deshmukh,Absent
+2026-10-29,DBMS,Sanya Kapoor,Present
+2026-10-29,DBMS,Siddharth Jain,Present
+2026-10-29,DBMS,Tanvi Gupta,Present
+2026-10-29,DBMS,Varun Reddy,Absent
+2026-10-29,DBMS,Zoya Khan,Present
+2026-10-29,DBMS,Arjun Patel,Absent
+2026-10-29,DSA,Aarav Mehta,Present
+2026-10-29,DSA,Ananya Iyer,Present
+2026-10-29,DSA,Diya Kulkarni,Present
+2026-10-29,DSA,Ishaan Verma,Present
+2026-10-29,DSA,Kabir Sharma,Present
+2026-10-29,DSA,Kavya Nair,Present
+2026-10-29,DSA,Meera Joshi,Present
+2026-10-29,DSA,Nikhil Rao,Present
+2026-10-29,DSA,Priya Menon,Present
+2026-10-29,DSA,Rohan Deshmukh,Absent
+2026-10-29,DSA,Sanya Kapoor,Absent
+2026-10-29,DSA,Siddharth Jain,Absent
+2026-10-29,DSA,Tanvi Gupta,Present
+2026-10-29,DSA,Varun Reddy,Present
+2026-10-29,DSA,Zoya Khan,Present
+2026-10-29,DSA,Arjun Patel,Late
+2026-10-29,Computer Networks,Aarav Mehta,Present
+2026-10-29,Computer Networks,Ananya Iyer,Present
+2026-10-29,Computer Networks,Diya Kulkarni,Absent
+2026-10-29,Computer Networks,Ishaan Verma,Present
+2026-10-29,Computer Networks,Kabir Sharma,Present
+2026-10-29,Computer Networks,Kavya Nair,Present
+2026-10-29,Computer Networks,Meera Joshi,Present
+2026-10-29,Computer Networks,Nikhil Rao,Absent
+2026-10-29,Computer Networks,Priya Menon,Late
+2026-10-29,Computer Networks,Rohan Deshmukh,Present
+2026-10-29,Computer Networks,Sanya Kapoor,Absent
+2026-10-29,Computer Networks,Siddharth Jain,Absent
+2026-10-29,Computer Networks,Tanvi Gupta,Present
+2026-10-29,Computer Networks,Varun Reddy,Present
+2026-10-29,Computer Networks,Zoya Khan,Absent
+2026-10-29,Computer Networks,Arjun Patel,Absent
